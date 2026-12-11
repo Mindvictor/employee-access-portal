@@ -31,19 +31,14 @@ employee-access-portal/
 └── README.md
 ```
 
-como rodar: 
+## Como rodar
 
-git clone https://github.com/Mindvictor/employee-access-portal.git
+Clone o repositório, instale as dependências e inicie o servidor:
+
+```bash
+git clone [https://github.com/Mindvictor/employee-access-portal.git](https://github.com/Mindvictor/employee-access-portal.git)
 cd employee-access-portal
-
-# (AMBIENTE VIRTUAL OPCIONAL)
-python3 -m venv venv
-source venv/bin/activate
-
-# python -m venv venv
-venv\Scripts\activate
-
-# pip install -r requirements.txt
+pip install -r requirements.txt
 python backend/app.py
 
 
