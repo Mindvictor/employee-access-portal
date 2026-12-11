@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel do Funcionário</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section id="login-view" class="card">
+      <h1>Acesso do Funcionário</h1>
+      <p class="subtitle">Digite seu registro e data de nascimento para liberar o painel.</p>
+
+      <form id="login-form">
+        <label for="registro">Número de Registro</label>
+        <input type="text" id="registro" name="registro" placeholder="Ex: 1001" required />
+
+        <label for="data_nascimento">Data de Nascimento (Senha)</label>
+        <input type="date" id="data_nascimento" name="data_nascimento" required />
+
+        <button type="submit" id="btn-entrar">Validar e Entrar</button>
+      </form>
+
+      <p id="erro-msg" class="erro" role="alert" hidden></p>
+    </section>
+
+    <section id="painel-view" class="card painel" hidden>
+      <div class="painel-header">
+        <div>
+          <span class="badge">Acesso Autorizado</span>
+          <h2 id="func-nome"></h2>
+          <p id="func-meta" class="subtitle"></p>
+        </div>
+        <button type="button" id="btn-sair" class="btn-secundario">Sair</button>
+      </div>
+
+      <div class="grid-cards">
+        <article class="mini-card">
+          <h3>Registro</h3>
+          <p id="func-registro"></p>
+        </article>
+        <article class="mini-card">
+          <h3>Setor</h3>
+          <p id="func-setor"></p>
+        </article>
+        <article class="mini-card">
+          <h3>Status</h3>
+          <p>Ativo no banco</p>
+        </article>
+      </div>
+
+      <div class="area-interna">
+        <h3>Módulo Interno Liberado</h3>
+        <p>Esta área só é exibida quando o registro e a data de nascimento conferem no banco de dados.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html> 
