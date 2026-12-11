@@ -8,6 +8,7 @@ Sistema web de autenticação corporativa onde o colaborador informa seu **núme
 2. **Back-end (Python + Flask):** recebe os dados, executa uma consulta parametrizada no banco SQLite e verifica se o registro e a data de nascimento correspondem a um colaborador cadastrado.
 3. **Controle de Interface:** caso a validação falhe (`401 Unauthorized`), o acesso é negado com alerta visual. Se os dados conferirem (`200 OK`), a tela de login é ocultada e o painel interno com as informações do funcionário é liberado.
 
+
 ## Tecnologias Utilizadas
 
 - **Front-end:** HTML5, CSS3, JavaScript (Vanilla / Fetch API)
@@ -17,7 +18,7 @@ Sistema web de autenticação corporativa onde o colaborador informa seu **núme
 ## Estrutura do Projeto
 
 ```text
-painel-acesso-funcionarios/
+employee-access-portal/
 ├── backend/
 │   ├── app.py          # Servidor Flask e rotas da API
 │   └── database.py     # Criação da tabela, dados de exemplo e validação
@@ -28,3 +29,21 @@ painel-acesso-funcionarios/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
+
+como rodar: 
+
+git clone https://github.com/Mindvictor/employee-access-portal.git
+cd employee-access-portal
+
+# (AMBIENTE VIRTUAL OPCIONAL)
+python3 -m venv venv
+source venv/bin/activate
+
+# python -m venv venv
+venv\Scripts\activate
+
+# pip install -r requirements.txt
+python backend/app.py
+
+
